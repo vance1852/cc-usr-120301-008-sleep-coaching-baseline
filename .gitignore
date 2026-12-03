@@ -10,3 +10,6 @@ coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# 本地演示运行产物（报告/快照/消息 JSONL），由 npm run demo 重新生成
+data/

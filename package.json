@@ -8,6 +8,10 @@
   },
   "scripts": {
     "check": "node src/check-scenario.mjs fixtures/scenario.json",
-    "test": "node --test"
+    "test": "node --test",
+    "demo": "node src/cli.mjs demo",
+    "replay": "node src/cli.mjs replay fixtures/scenario.json",
+    "serve": "node src/cli.mjs serve --seed --port 8787",
+    "start": "node src/cli.mjs serve --seed --port 8787"
   }
 }
